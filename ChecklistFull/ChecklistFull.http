@@ -1,0 +1,6 @@
+@ChecklistFull_HostAddress = http://localhost:5208
+
+GET {{ChecklistFull_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
